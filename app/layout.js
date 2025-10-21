@@ -1,4 +1,4 @@
-import { Inter } from "next/font/google";
+import { Turret_Road } from "next/font/google";
 import "./globals.css";
 import { ClerkProvider } from "@clerk/nextjs";
 import { Toaster } from "sonner";
@@ -6,7 +6,7 @@ import Header from "@/components/header";
 import { ThemeProvider } from "@/components/theme-provider";
 import { dark } from "@clerk/themes";
 
-const inter = Inter({ subsets: ["latin"] });
+const turretRoad = Turret_Road({ subsets: ["latin"], weight: "700" });
 
 export const metadata = {
   title: "AI Career Coach",
@@ -24,7 +24,7 @@ export default function RootLayout({ children }) {
         <head>
           <link rel="icon" href="/logo.png" sizes="any" />
         </head>
-        <body className={`${inter.className}`}>
+        <body className={turretRoad.className}>
           <ThemeProvider
             attribute="class"
             defaultTheme="dark"

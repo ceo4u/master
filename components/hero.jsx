@@ -2,8 +2,9 @@
 
 import React, { useEffect, useRef } from "react";
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import Button from "@/components/button";
 import Link from "next/link";
+
 
 const HeroSection = () => {
   const imageRef = useRef(null);
@@ -35,7 +36,7 @@ const HeroSection = () => {
             <br />
             Discover Your Path
           </h1>
-          <p className="mx-auto max-w-[600px] text-muted-foreground md:text-xl">
+          <p >
             Empower your professional journey with tailored guidance, interview coaching, and AI-driven tools designed to ensure your success. Let's build your future together.
           </p>
         </div>
